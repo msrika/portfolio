@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srika | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/4d3f4f2d74.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            SRIKA
+        </div>
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#education">Education</a></li>
+
+            <li><a href="#certification">Certification</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <button id="themeToggle" class="theme-btn">Dark Mode</button>
+
+    </nav>
+
+    <!-- Hero -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+
+            <h1>Hello, I'm <span>Srika</span></h1>
+
+            <h3>Software Developer | Full Stack & AI Enthusiast</h3>
+
+            <p>
+
+                Aspiring Software Developer passionate about Full Stack Web
+                Development, AI/ML and building real-world applications.
+
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn">View My Work</a>
+                <button id="downloadResumeBtn" class="btn">Download Resume</button>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/profile.jpg" alt="Profile">
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+
+            I am a B.Tech Artificial Intelligence & Data Science student at
+            Kongu Engineering College. I enjoy building full-stack web
+            applications using React.js, Node.js, Express.js and MongoDB.
+            I also have a strong interest in Artificial Intelligence,
+            Machine Learning and solving real-world problems through
+            technology.
+
+        </p>
+
+    </section>
+
+    <!-- Skills -->
+
+    <section id="skills">
+
+        <h2>Skills</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Programming</h3>
+
+                <p>Java</p>
+                <p>Python</p>
+                <p>C</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Frontend</h3>
+
+                <p>HTML</p>
+                <p>CSS</p>
+                <p>JavaScript</p>
+                <p>React.js</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Backend</h3>
+
+                <p>Node.js</p>
+                <p>Express.js</p>
+                <p>MongoDB</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>AI / ML</h3>
+
+                <p>Data Preprocessing</p>
+                <p>Model Deployment</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-card">
+
+            <h3>💝 Charity Donation Platform</h3>
+
+            <p>
+
+                Developed a full-stack Charity Donation Platform using the
+                MERN Stack that enables users to donate securely and allows
+                administrators to manage campaigns and donations.
+
+            </p>
+
+            <p>
+
+                <strong>Tech Stack:</strong>
+
+                React.js | Node.js | Express.js | MongoDB
+
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>🧠 Early Identification of Neurodivergence for Girls</h3>
+
+            <p>
+
+                Developed a full-stack web application that helps create
+                awareness about neurodivergent traits in girls using
+                age-specific questionnaires and an interactive interface.
+
+            </p>
+
+            <p>
+
+                <strong>Tech Stack:</strong>
+
+                React.js | Node.js | Express.js | MongoDB
+
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>⚡ Smart Footstep Energy Harvesting System</h3>
+
+            <p>
+
+                Designed an energy harvesting system that converts
+                mechanical energy from footsteps into electrical energy
+                using piezoelectric sensors.
+
+            </p>
+
+            <p>
+
+                <strong>Technology:</strong>
+
+                Arduino | Piezoelectric Sensors | Battery
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <div class="edu">
+
+            <h3>Kongu Engineering College</h3>
+
+            <p>B.Tech Artificial Intelligence & Data Science</p>
+
+            <p>CGPA : 6.57</p>
+
+        </div>
+
+        <br>
+
+        <div class="edu">
+
+            <h3>Trinity Academy</h3>
+
+            <p>Higher Secondary</p>
+
+            <p>79.3%</p>
+
+        </div>
+
+    </section>
+
+    <!-- =======================
+     Certifications
+======================== -->
+
+<section id="certification">
+
+    <h2>Certifications</h2>
+
+    <div class="certificate-container">
+
+        <div class="certificate-card" data-title="Oracle Cloud Certified" data-issuer="Oracle" data-date="2025" data-description="Completed the Oracle Cloud certification focused on cloud infrastructure, microservices, and DevOps automation.">
+            <img src="images/oracle.png" alt="Oracle Certificate">
+            <h3>Oracle Cloud Certified</h3>
+            <button class="certificate-btn">View Details</button>
+        </div>
+
+        <div class="certificate-card" data-title="NVIDIA Deep Learning" data-issuer="NVIDIA" data-date="2024" data-description="Earned certification in deep learning fundamentals, model optimization, and AI inference workflows.">
+            <img src="images/nvidia.png" alt="NVIDIA Certificate">
+            <h3>NVIDIA Deep Learning</h3>
+            <button class="certificate-btn">View Details</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================
+     Certificate Popup
+======================== -->
+
+<div id="certificateModal" class="certificate-modal">
+    <div class="certificate-modal-content">
+        <span class="close-btn" onclick="closeCertificate()">&times;</span>
+        <h3 id="certTitle"></h3>
+        <p id="certIssuer"></p>
+        <p id="certDate"></p>
+        <img id="certificateImage">
+        <p id="certDescription"></p>
+    </div>
+</div>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>📧 srikamurugesh@gmail.com</p>
+
+        <p>📱 +91 8807434799</p>
+
+        <p>📍 Namakkal, Tamil Nadu</p>
+
+        <br>
+
+        <p>
+
+            <a href="https://github.com/msrika" target="_blank">
+
+                GitHub
+
+            </a>
+
+        </p>
+
+        <p>
+
+            <a href="https://leetcode.com/u/srika_M" target="_blank">
+
+                LeetCode
+
+            </a>
+
+        </p>
+
+        <p>
+
+            <a href="https://www.linkedin.com/in/srika-murugesh-232182346/"
+                target="_blank">
+
+                LinkedIn
+
+            </a>
+
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="footer-content">
+            <p class="footer-main">© 2026 Srika | Software Developer | Full Stack & AI Enthusiast</p>
+            <p class="footer-tagline">Ready to bring smart, human-centered products to life.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
